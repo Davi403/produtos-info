@@ -1,0 +1,17 @@
+
+const express = require('express'); 
+const router = express.Router(); 
+const infoController = require('../controllers/infoControllers'); 
+
+router.get('/', infoController.getInfo); 
+ 
+
+router.post('/', infoController.createInfo); 
+ 
+
+router.put('/:id', infoController.updateInfo); 
+ 
+
+router.delete('/:id', infoController.deleteInfo); 
+ 
+module.exports = router;
